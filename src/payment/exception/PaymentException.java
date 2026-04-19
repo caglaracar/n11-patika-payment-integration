@@ -1,4 +1,4 @@
-package payment;
+package payment.exception;
 
 // Ödeme sırasında oluşan hatalar için özel exception sınıfı tanımladık.
 public class PaymentException extends RuntimeException {

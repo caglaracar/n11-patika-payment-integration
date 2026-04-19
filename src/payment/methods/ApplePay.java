@@ -1,7 +1,6 @@
 package payment.methods;
 
-import payment.PaymentException;
-import payment.PaymentMethod;
+import payment.exception.PaymentException;
 
 // Yeni eklenen ödeme yöntemi.
 // Mevcut hiçbir sınıfa dokunmadan sadece PaymentMethod arayüzünü uyguladık (OCP).

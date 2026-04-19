@@ -1,4 +1,4 @@
-package payment;
+package payment.methods;
 
 // Yeni bir yöntem eklemek için sadece bu arayüzü implement etmek yeterli olacaktırr!! (OCP yi burada uyguluyoruz).
 public interface PaymentMethod {

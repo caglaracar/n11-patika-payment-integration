@@ -1,7 +1,6 @@
 package payment.methods;
 
-import payment.PaymentException;
-import payment.PaymentMethod;
+import payment.exception.PaymentException;
 
 public class PayPal implements PaymentMethod {
 
